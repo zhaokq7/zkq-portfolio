@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#d00643">
+  <meta name="description" content="赵康企的作品集，包含标注页面、Procreate 绘画与 AI 辅助作品。">
+  <title>作品 · ZhaoKangQi</title>
+  <link rel="stylesheet" href="../site.css">
+  <script src="../page-transition.js"></script>
+  <link rel="stylesheet" href="./showcase.css">
+  <script src="./showcase.js?v=images-only" defer></script>
+</head>
+<body class="showcase">
+  <a class="skip" href="#main">跳到主要内容</a>
+  <header class="header">
+    <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true"></span><span>ZhaoKangQi</span></a>
+    <nav class="nav" aria-label="主导航">
+      <a href="./index.html" aria-current="page">作品</a>
+      <a href="../projects/index.html">项目</a>
+      <a href="../resume/index.html">联系我</a>
+    </nav>
+    <a class="back" href="../index.html">返回首页 ↗</a>
+  </header>
+  <main class="showcase-hero" id="main">
+    <div class="showcase-media" aria-hidden="true">
+      <video class="showcase-video" src="../assets/showcase.mp4" muted playsinline preload="auto" poster="../assets/showcase-start.jpg" tabindex="-1"></video>
+    </div>
+    <button class="intro-play" type="button" hidden>播放展示动画</button>
+    <section class="showcase-copy" aria-labelledby="gallery-title" hidden>
+      <div class="gallery-heading"><h1 id="gallery-title">作品集</h1><span>7 件作品</span></div>
+      <div class="work-gallery" aria-label="纵向循环作品幻灯片">
+        <div class="gallery-track"></div>
+      </div>
+      <div class="gallery-footer">
+        <span>点击查看大图</span>
+        <a href="../projects/index.html">查看项目经历 ↗</a>
+      </div>
+    </section>
+  </main>
+  <dialog class="work-dialog" aria-label="作品预览">
+    <button class="dialog-close" type="button" aria-label="关闭作品预览">关闭 ×</button>
+    <img class="dialog-image" alt="">
+    <div class="dialog-footer">
+      <a class="work-original" target="_blank" rel="noopener">查看原图 ↗</a>
+    </div>
+  </dialog>
+</body>
+</html>

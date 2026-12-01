@@ -1,0 +1,50 @@
+.showcase { --page: #d00643; --ink: #fff4ee; --accent: #f5fac3; }
+.showcase .header { position: absolute; inset: 0 0 auto; border-color: #fff4ee44; }
+.showcase .nav a { color: var(--ink); }
+.showcase .nav a:hover, .showcase .nav a[aria-current] { color: var(--accent); }
+.showcase .back { justify-self: end; font-size: .75rem; color: var(--ink); }
+.showcase-hero { position: relative; isolation: isolate; overflow: hidden; min-height: 100svh; background: #d00643; }
+.showcase-media { position: absolute; z-index: -1; inset: 0; background: url("../assets/showcase-pose.jpg") 70% center / cover no-repeat; }
+.showcase-video { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 70% center; }
+.showcase-media::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, #78002330, transparent 20%); }
+.showcase-hero[data-still] .showcase-video { visibility: hidden; }
+.showcase-copy { position: relative; width: clamp(18rem, 28vw, 27rem); padding-top: 7.7rem; padding-bottom: 5rem; margin-left: clamp(2rem, 8vw, 9rem); animation: gallery-arrival .7s ease both; }
+@keyframes gallery-arrival { from { opacity: 0; transform: translateY(1.5rem); } to { opacity: 1; transform: none; } }
+.gallery-heading, .gallery-footer { display: flex; align-items: center; justify-content: space-between; gap: .75rem; }
+.gallery-heading { margin-bottom: .8rem; }
+.gallery-heading h1 { font-size: 1.2rem; font-weight: 550; margin: 0; letter-spacing: .03em; }
+.gallery-heading span, .gallery-footer { font-size: .68rem; color: #fff4eec9; }
+.work-gallery { --gallery-gap: 1rem; height: clamp(19rem, 58svh, 39rem); overflow: hidden; mask-image: linear-gradient(transparent, #000 5%, #000 95%, transparent); }
+.gallery-track { animation: gallery-scroll 76s linear infinite; }
+.gallery-group { display: grid; gap: var(--gallery-gap); padding-bottom: var(--gallery-gap); }
+@keyframes gallery-scroll { to { transform: translateY(-50%); } }
+.work-card { position: relative; display: block; width: 100%; padding: 0; overflow: hidden; border: 1px solid #ffffff60; border-radius: .35rem; background: #202020; cursor: pointer; color: #fff; text-align: left; transition: border-color .2s; }
+.work-card img { display: block; width: 100%; height: auto; }
+.work-card:hover { border-color: var(--accent); }
+.gallery-footer { margin-top: .8rem; }
+.intro-play, .dialog-close { border: 1px solid #ffffff66; border-radius: 2rem; background: #65002230; color: #fff4ee; cursor: pointer; padding: .35rem .8rem; min-height: 2.75rem; font-size: .72rem; }
+.intro-play:hover { background: #65002280; }
+.intro-play { position: absolute; top: 50%; left: 12%; font-size: .85rem; padding-inline: 1.4rem; }
+.work-dialog { width: min(90vw, 62rem); max-height: 92svh; border: 1px solid #ffffff45; padding: 3.5rem 1rem 1rem; background: #171717; color: #fff4ee; border-radius: .7rem; }
+.work-dialog::backdrop { background: #0e0710d9; backdrop-filter: blur(12px); }
+.dialog-close { position: absolute; right: 1rem; top: .5rem; background: transparent; }
+.dialog-image { display: block; width: 100%; max-height: 70svh; object-fit: contain; }
+.dialog-footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .5rem 1rem; }
+.work-original { display: inline-flex; align-items: center; min-height: 2.75rem; font-size: .75rem; color: #e3edc2; }
+@media (max-width: 760px) {
+  .showcase .header { grid-template-columns: 1fr; justify-items: start; gap: .5rem; padding-block: .85rem; }
+  .showcase .back { display: none; }
+  .showcase .nav { gap: .6rem; }
+  .showcase .nav a { padding-left: 0; padding-right: .6rem; }
+  .showcase-media { inset: 7rem 0 auto; height: 50svh; min-height: 21rem; }
+  .showcase-video, .showcase-media { object-position: 70% center; background-position: 70% center; }
+  .showcase-media::after { background: linear-gradient(0deg, #d00643, transparent 20%); }
+  .showcase-hero { padding-bottom: 4rem; min-height: 100svh; }
+  .showcase-copy { width: auto; margin-inline: var(--gutter); padding-top: max(54svh, 26rem); padding-bottom: 2rem; }
+  .work-gallery { height: 27rem; }
+  .intro-play { top: 58svh; left: var(--gutter); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .showcase-copy { animation: none; }
+  .work-gallery { overflow-y: auto; mask-image: none; }
+}

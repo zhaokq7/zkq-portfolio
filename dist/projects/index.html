@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#030506">
+  <meta name="description" content="赵康企的多模态项目经历，涵盖海艺 AI 图像训练数据质检、文生图竞品评测及零一万物音视频评测。">
+  <title>项目 · ZhaoKangQi</title>
+  <link rel="stylesheet" href="../site.css">
+  <script src="../page-transition.js"></script>
+  <link rel="stylesheet" href="./projects.css">
+</head>
+<body class="projects">
+  <a class="skip" href="#main">跳到主要内容</a>
+  <header class="header">
+    <a class="brand" href="../index.html" aria-label="ZhaoKangQi 首页">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>ZhaoKangQi</span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="../showcase/index.html">作品</a>
+      <a href="./index.html" aria-current="page">项目</a>
+      <a href="../resume/index.html">联系我</a>
+    </nav>
+    <a class="back" href="../index.html">返回首页 ↗</a>
+  </header>
+  <main id="main">
+  <section class="project-stage" aria-labelledby="project-title">
+    <video class="project-video" src="../assets/projects.mp4" autoplay muted loop playsinline preload="auto" poster="../assets/projects-poster.jpg" aria-label="项目动态背景"></video>
+    <div class="project-heading">
+      <p class="project-kicker">多模态数据与模型评测</p>
+      <h1 id="project-title">把视觉判断<br>转化为评测依据</h1>
+      <a class="explore-projects" href="#project-cases">查看三个项目 <span aria-hidden="true">↓</span></a>
+    </div>
+  </section>
+  <div class="project-content" id="project-cases">
+    <nav class="project-index" aria-label="项目目录">
+      <a href="#image-quality">图像数据质检</a>
+      <a href="#text-to-image">文生图竞品评测</a>
+      <a href="#audio-video">音视频模型评测</a>
+    </nav>
+
+    <article class="project-case" id="image-quality" aria-labelledby="image-title">
+      <header class="case-heading">
+        <p class="case-client">海艺 AI · SeaArt AI</p>
+        <h2 id="image-title">高质量图像<br>训练数据质检</h2>
+        <p class="case-role">我的角色 · 数据质检</p>
+        <p class="case-summary">为图像生成模型筛选可用训练数据，复核图片质量、分类标签与图文描述的一致性，覆盖摄影、动漫、数字插画及 3D 等视觉风格。</p>
+      </header>
+      <div class="case-body">
+        <section><h3>判断难点</h3><p>景深虚化容易被当成失焦，艺术颗粒感和夸张比例也容易被判为质量缺陷。统一尺度需要兼顾不同风格的表达逻辑。</p></section>
+        <section><h3>我做了什么</h3><ul>
+          <li>结合动画专业基础，梳理清晰度、构图、光影与结构完整性的判断边界，整理正反例和边界案例。</li>
+          <li>对合格池进行正向抽检，同时复核剔除池，排查优质风格图被误筛的问题。</li>
+          <li>核验风格、主体、场景标签与 Caption 中的数量、属性、动作和空间关系，反馈高频错误并复检返修数据。</li>
+        </ul></section>
+        <section class="case-outcome"><h3>项目沉淀</h3><p>参与迭代图像筛选与分类质检 SOP，沉淀可复用的正反例案例库，让后续批次沿用同一套判断标准。</p></section>
+      </div>
+    </article>
+
+    <article class="project-case" id="text-to-image" aria-labelledby="t2i-title">
+      <header class="case-heading">
+        <p class="case-client">海艺 AI · SeaArt AI</p>
+        <h2 id="t2i-title">文生图模型<br>竞品盲评</h2>
+        <p class="case-role">我的角色 · 项目助理</p>
+        <p class="case-summary">对比自研模型与三款竞品在人像、广告、风景和建筑场景中的表现，为模型能力诊断与版本迭代提供评测依据。</p>
+      </header>
+      <div class="case-body">
+        <dl class="case-metrics"><div><dt>核心评测集</dt><dd>500<span>条</span></dd></div><div><dt>团队正式盲评交付</dt><dd>2,000<span>条</span></dd></div><div><dt>团队抽检准确率</dt><dd>95%<span>以上</span></dd></div></dl>
+        <section><h3>我做了什么</h3><ul>
+          <li>协助构建分场景、分难度的测试提示词，对四款模型结果匿名化，统一盲评输入。</li>
+          <li>组织 100 条同题样本独立试标，集中讨论次要属性遗漏、局部画面瑕疵等分档争议，协助负责人细化评分边界。</li>
+          <li>跟进排产、抽检与返修复核，协同推进标注、质检、反馈、返修、复检的质量闭环。</li>
+          <li>按模型、评测维度、业务场景和难度进行交叉分析，整理结构化问题标签与典型 Bad Case。</li>
+        </ul></section>
+        <section class="case-outcome"><h3>交付与价值</h3><p>团队在 20 个工作日内按期完成正式盲评交付，输出评测报告与问题案例库，支持自研模型短板定位和下一版本优化。</p></section>
+      </div>
+    </article>
+
+    <article class="project-case" id="audio-video" aria-labelledby="av-title">
+      <header class="case-heading">
+        <p class="case-client">零一万物</p>
+        <h2 id="av-title">多模态音视频<br>模型评测</h2>
+        <p class="case-role">我的工作 · 建集、盲评与问题归因</p>
+        <p class="case-summary">围绕不同业务场景比较三款模型的视听生成能力，覆盖人物、动漫、运动、城市、户外和舞台等场景，为模型选型提供参考。</p>
+      </header>
+      <div class="case-body">
+        <dl class="case-metrics"><div><dt>核心评测集</dt><dd>400<span>条</span></dd></div><div><dt>团队音视频评估</dt><dd>1,200<span>条</span></dd></div><div><dt>核心评测维度</dt><dd>6<span>项</span></dd></div></dl>
+        <section><h3>我做了什么</h3><ul>
+          <li>参与使用 Python 与通义千问批量构建简单、中等、困难三级测试集，覆盖复杂动作、镜头约束与声画同步要求。</li>
+          <li>围绕原图一致性、指令遵循、运动质量、画面质量、音频质量与音画同步开展盲评。</li>
+          <li>通过试标案例校准评分尺度，参与分批复检与争议归因，关注跨批次标准的一致性。</li>
+          <li>为低分样本保留输入图、问题关键帧、时间戳与二级标签，让动态缺陷可追溯、可复现。</li>
+        </ul></section>
+        <section class="case-outcome"><h3>交付与价值</h3><p>团队完成跨三款模型的音视频评估，沉淀评测规范、视听案例及可视化问题归因资料，为不同业务场景的模型选型与效果迭代提供依据。</p></section>
+      </div>
+    </article>
+
+    <section class="working-method" aria-labelledby="method-title">
+      <h2 id="method-title">工作中，我关注这些细节</h2>
+      <div><h3>把标准讲清楚</h3><p>用正反例与边界案例，把抽象的审美判断转化为团队可执行的规则。</p></div>
+      <div><h3>让问题可复现</h3><p>为评测分数补充标签、关键帧和归因说明，让结果能进入后续复盘。</p></div>
+      <div><h3>从创作理解画面</h3><p>动画专业的训练与 Procreate 绘画实践，让我持续关注构图、风格、动作和视觉表现。</p></div>
+    </section>
+  </div>
+  <footer class="page-footer"><span>赵康企 · AI 训练师</span><a href="../index.html">返回首页 ↗</a></footer>
+  </main>
+</body>
+</html>

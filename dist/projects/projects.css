@@ -1,0 +1,56 @@
+.projects { --page: #030506; --accent: #d3e6d4; }
+.projects .header { position: absolute; inset: 0 0 auto; border-color: #ffffff25; }
+.projects .back { justify-self: end; font-size: .75rem; }
+.project-stage { position: relative; isolation: isolate; min-height: 100svh; overflow: hidden; display: flex; align-items: flex-end; padding: 8rem var(--gutter) 4rem; }
+.project-video { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.project-stage::after { content: ""; position: absolute; z-index: -1; inset: 0; background: linear-gradient(0deg, #0009, transparent 42%, transparent 80%, #0005); pointer-events: none; }
+.project-heading h1 { margin: 0; font-size: clamp(3.5rem, 9vw, 8rem); letter-spacing: -.07em; line-height: 1; font-weight: 600; }
+@media (max-width: 680px) {
+  .projects .header { grid-template-columns: 1fr auto; }
+  .projects .back { display: none; }
+  .projects .nav { gap: .5rem; }
+  .project-stage { padding-bottom: 3rem; }
+}
+
+html { scroll-behavior: smooth; }
+.project-stage { min-height: min(100svh, 62rem); }
+.project-heading { max-width: 54rem; }
+.project-kicker, .case-client { color: var(--accent); font-size: .78rem; letter-spacing: .08em; }
+.project-heading h1 { font-size: clamp(3.2rem, 6.8vw, 6.6rem); line-height: 1.15; letter-spacing: -.065em; }
+.explore-projects { display: inline-flex; align-items: center; gap: 2rem; min-height: 2.8rem; margin-top: 1.7rem; border-bottom: 1px solid #ffffff60; font-size: .8rem; }
+.explore-projects:hover { color: var(--accent); }
+.project-content { max-width: 90rem; padding: 0 var(--gutter); margin: auto; }
+.project-index { display: flex; flex-wrap: wrap; gap: .5rem 2.5rem; padding: 2rem 0; border-bottom: 1px solid var(--line); }
+.project-index a { display: flex; align-items: center; min-height: 2.75rem; color: #c6cece; font-size: .85rem; }
+.project-index a:hover { color: var(--accent); }
+.project-case { display: grid; grid-template-columns: 1fr 1.5fr; gap: clamp(2rem, 7vw, 7rem); padding: clamp(3.5rem, 7vw, 7rem) 0; border-bottom: 1px solid var(--line); scroll-margin-top: 2rem; }
+.case-client { margin: 0 0 1rem; }
+.case-heading h2 { margin: 0; font-size: clamp(2.2rem, 3.4vw, 3.6rem); line-height: 1.2; font-weight: 550; letter-spacing: -.05em; }
+.case-role { margin: 1.5rem 0 1rem; font-size: .78rem; color: var(--accent); }
+.case-summary { max-width: 25rem; color: #a7b0b0; font-size: .87rem; line-height: 1.9; }
+.case-body section + section { margin-top: 2rem; }
+.case-body h3 { margin: 0 0 .8rem; font-size: .93rem; font-weight: 550; color: #edf0ec; }
+.case-body p, .case-body li { color: #b8c0c0; font-size: .9rem; line-height: 1.95; }
+.case-body p { margin: 0; }
+.case-body ul { margin: 0; padding-left: 1.15rem; }
+.case-body li + li { margin-top: .7rem; }
+.case-outcome { border-left: 2px solid #9caf94; padding-left: 1.2rem; }
+.case-metrics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 0 0 2.5rem; padding-bottom: 2rem; border-bottom: 1px solid var(--line); }
+.case-metrics dt { color: #9da9a9; font-size: .68rem; margin-bottom: .6rem; }
+.case-metrics dd { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem; margin: 0; font-size: clamp(1.75rem, 2.9vw, 2.7rem); letter-spacing: -.045em; line-height: 1.25; }
+.case-metrics dd span { color: #b8c0c0; font-size: .68rem; letter-spacing: 0; }
+.working-method { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; padding: 4.5rem 0; }
+.working-method h2 { grid-column: 1 / -1; margin: 0 0 1rem; font-size: clamp(1.5rem, 3vw, 2.4rem); font-weight: 550; }
+.working-method h3 { margin: 0 0 .75rem; font-size: 1rem; font-weight: 500; }
+.working-method p { margin: 0; color: #a7b0b0; font-size: .85rem; line-height: 1.9; }
+@media (max-width: 760px) {
+  .project-case { grid-template-columns: 1fr; gap: 1.7rem; }
+  .project-stage { min-height: 92svh; }
+  .case-summary { max-width: 36rem; }
+  .case-heading h2 br { display: none; }
+  .case-role { margin-top: 1rem; }
+  .case-metrics { gap: .7rem; }
+  .working-method { grid-template-columns: 1fr; gap: 2rem; }
+  .working-method h2 { margin-bottom: 0; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e1e1e">
+  <meta name="description" content="赵康企，AI 训练师，动画专业本科，专注多模态数据质检、文生图与音视频评测。">
+  <title>ZKQ Personal Website</title>
+  <link rel="stylesheet" href="./site.css">
+  <script src="./page-transition.js"></script>
+  <link rel="stylesheet" href="./cover.css">
+  <script src="./cover.js" defer></script>
+  <script src="./cursor-effects.js" defer></script>
+  <script src="./ripples.js" defer></script>
+  <link rel="prefetch" href="./assets/showcase-start.jpg" as="image">
+</head>
+<body class="home crystal-cover">
+  <a class="skip" href="#main">跳到主要内容</a>
+  <header class="header" data-launch-content inert>
+    <a class="brand" href="./index.html" aria-current="page">
+      <span class="cover-mark" aria-hidden="true">✦</span>
+      <span>ZKQ</span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="./showcase/index.html">作品 <span aria-hidden="true">↗</span></a>
+      <a href="./projects/index.html">项目</a>
+      <a href="./resume/index.html">联系我</a>
+    </nav>
+  </header>
+
+  <main class="hero" id="main">
+    <div class="scene" aria-hidden="true">
+      <div class="crystal-media">
+        <video class="scene-video" autoplay muted loop playsinline preload="auto" poster="./assets/crystal-poster.jpg" tabindex="-1">
+          <source src="./assets/crystal-loop.mp4" type="video/mp4">
+        </video>
+        <div class="crystal-halo"></div>
+      </div>
+      <div class="scene-light"></div>
+    </div>
+    <div class="intro-blur" aria-hidden="true"></div>
+    <div class="launch-wave" aria-hidden="true" hidden></div>
+    <div class="cover-title" data-launch-content inert>
+      <h1 tabindex="-1" lang="en">ZKQ <span>Personal Website</span></h1>
+    </div>
+    <button class="cover-launch" type="button" aria-label="启动个人网站" aria-controls="main" aria-expanded="false">
+      <span class="launch-icon" aria-hidden="true"></span>
+      <span>启动</span>
+    </button>
+  </main>
+  <canvas class="cursor-particles" aria-hidden="true"></canvas>
+</body>
+</html>
